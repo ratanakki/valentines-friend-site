@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Valentine's Day</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="daisy-container"></div>
+
+
+
+    <!-- Background Music -->
+  <div class="music-toggle">
+    <label class="switch">
+        <input type="checkbox" id="musicToggle">
+        <span class="slider"></span>
+    </label>
+    <span>Background Music</span>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="music/bg-music.mp3" type="audio/mpeg">
+</audio>
+
+
+    <!-- Floating Daisies -->
+    <div class="flowers"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Happy Valentine's Day to Oscar's & Milo's Fav Human</h1>
+        <p>To an awesome friend I made last year</p>
+        <div id="counter"></div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline">
+        <h2>Our Memories 🌸</h2>
+
+        <div class="carousel-wrapper">
+        <button class="nav left" onclick="scrollTimeline(-1)">❮</button>
+
+        <div class="timeline-container" id="timelineContainer">
+
+        <div class="memory">
+            <img src="images/timeline1.jpeg">
+            <p>Meeting this cutie</p>
+        </div>
+
+        <div class="memory">
+            <img src="images/timeline2.jpeg">
+            <p>One wonderful lady introducing me another</p>
+        </div>
+
+        <div class="memory">
+            <img src="images/timeline3.jpeg">
+            <p>X-mas Special</p>
+        </div>
+
+        <div class="memory">
+            <img src="images/timeline4.jpeg">
+            <p>The chaos we survived</p>
+        </div>
+
+        <div class="memory">
+            <img src="images/timeline5.jpeg">
+            <p>Proof that you give out positive energy</p>
+        </div>
+
+        </div>
+        <button class="nav right" onclick="scrollTimeline(1)">❯</button>
+            </div>
+    </section>
+
+    <!-- FLIP CARDS -->
+    <section class="cards">
+        <div class="card">
+            <div class="card-inner">
+                <div class="front">Why You're Special 🌼</div>
+                <div class="back">You make life lighter, funnier, and brighter.
+                    Your energy is contagious
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="front">Things I Admire 💛</div>
+                <div class="back">Your ability to make friends.Your ability to dream big. </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="front">Why I'm Glad We Met 🌸</div>
+                <div class="back">Because some people feel like sunshine.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHOTO BOOTH -->
+    <section class="booth">
+        <h2>Photo Booth 📸</h2>
+        <div class="gallery">
+            <!-- 10 Photos -->
+            <img src="images/booth1.jpeg">
+            <img src="images/booth2.jpeg">
+            <img src="images/booth3.jpeg">
+            <img src="images/booth4.jpeg">
+            <img src="images/booth5.jpeg">
+            <img src="images/booth6.jpeg">
+            <img src="images/booth7.jpeg">
+            <img src="images/booth8.jpeg">
+            <img src="images/booth9.jpeg">
+            
+        </div>
+    </section>
+
+    <!-- SURPRISE -->
+    <section class="surprise">
+        <button onclick="showSurprise()">Click if you're brave 🌼</button>
+    </section>
+    
+    <div class="modal" id="surpriseModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>For You 🌸</h2>
+        <p>
+            Thank you for being one of the best parts of my year.
+            Not lovers. Not ordinary friends.
+            Just something rare and valuable. You will achieve everything you have dreamed of (Bright hai re tuu).You deserve all the happiness and many big things are waiting for you. 
+            Stay happy and never let your radiating energy fade!!!!!!
+        </p>
+     </div>
+</div>    
+    
+
+<script src="script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</body>
+</html>
